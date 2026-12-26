@@ -11,6 +11,7 @@ Imported 11 October 2026. R1 files are the existing review snapshot, not newly v
 | China purchasing shortlist | [China procurement](CHINA_PROCUREMENT.md) | 11 October 2026; prices, MOQ, dimensions and unresolved alternatives |
 | Decisions and actions | [Plan](PLAN.md) | Active |
 | Editable clamp CAD | [OpenSCAD](../../hardware/a1/cad/r1/A1_leaf_clamp.scad) | R1 review only |
+| Editable clamp CAD R2 | [OpenSCAD](../../hardware/a1/cad/r2/A1_leaf_clamp.scad), [notes](../../hardware/a1/cad/r2/README.md), [dimensions](../../hardware/a1/cad/r2/A1_dimensions_R2.csv) | Review draft; STL, 3MF and images exported; not printed; corrects R1 assembly faults |
 | CAD dimensions | [Dimension schedule](../../hardware/a1/cad/r1/A1_dimensions_R1.csv) | R1 provisional supplier dimensions |
 | Review drawing pack | [PDF](../../hardware/a1/cad/r1/A1_CAD_Review_R1.pdf) | R1; five pages |
 | Part geometry | [CAD folder](../../hardware/a1/cad/r1/) | Lower/upper jaws, source/collector cartridges, reference pin STL |

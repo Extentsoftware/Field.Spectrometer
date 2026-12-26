@@ -53,6 +53,8 @@ All BOM IDs reviewed in [CHINA_PROCUREMENT.md](CHINA_PROCUREMENT.md). Several ma
 
 R2 CAD requires selected supplier dimensions and a thermal/mechanical review. Powered testing requires a reviewed electrical and heat-management arrangement. Nutrient estimates require crop-specific calibration and independent validation; neither laboratory replacement nor return on investment is established by purchasing a spectrometer.
 
+CAD R1 cannot be assembled as drawn. A [draft R2](../../hardware/a1/cad/r2/README.md) corrects the assembly faults; it is rendered but not printed or released, and the gate above still applies.
+
 ## Later backlog
 
 - A-2: reflectance head, cuvette workflow, battery/controller/display, QC monitoring and field enclosure.

@@ -13,6 +13,7 @@ HYD1 fibre-coupled spectrometer with a controlled light source and transmission-
 - [File register](docs/project/FILES.md) — design files, revisions and missing documents.
 - [Decisions and tasks](docs/project/PLAN.md) — scope, next steps and release gates.
 - [A-1 CAD R1](hardware/a1/cad/r1/README.md) — editable OpenSCAD, review views and exported geometry.
+- [A-1 CAD R2 draft](hardware/a1/cad/r2/README.md) — corrects R1 assembly faults; not yet printed.
 - [CAD review PDF](hardware/a1/cad/r1/A1_CAD_Review_R1.pdf).
 
 **CAD R1 is a review concept, not a manufacturing release.** Optical component sizes are provisional. The main electronics casing still needs CAD. Resolve thermal protection, supplier dimensions and mechanical clearances before printing functional parts.
