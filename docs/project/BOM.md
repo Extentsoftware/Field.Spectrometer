@@ -11,7 +11,7 @@ Revision 2 — 11 October 2026. One transmission-only bench prototype. No orders
 | A1-004B | G4 M42 6 V 10 W capsule | 1 | S03 | Proposed bench choice, £7.57 inc VAT; source head redesign |
 | A1-005 | K507K ceramic G4 holder | 1 | S13 | Panel cutout known; body/panel thickness and VAT check |
 | A1-006 | Edmund 63-224 silica diffuser | 1 | S04 | 12.5 × 1.6 mm; does not fit provisional R1 seat |
-| A1-007 | Black silicone leaf gaskets | 2 | S12 | Cut from 0.8 mm stock; request small offcut; force test |
+| A1-007 | Black silicone leaf gaskets | 2 | S12 | Cut from 0.8 mm stock; request small offcut; force test; CAD R2 draft instead assumes 1.5 mm sponge silicone, unsourced |
 | A1-008 | Metal/ceramic lamp support and thermal barrier | 1 set | S14 + fabrication | Raw aluminium priced; completed thermal assembly unquoted |
 | A1-009 | Pololu D30V30F6 6 V regulator | 1 | S08 | Bench candidate; verify startup, ripple and temperature |
 | A1-010 | Lamp enable control | 1 arrangement | Regulator EN + wiring | Separate automatic driver deferred; control detail pending |

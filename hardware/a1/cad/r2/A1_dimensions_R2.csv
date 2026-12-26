@@ -1,0 +1,24 @@
+parameter,value_mm,status,notes
+jaw_width,70,proposed,
+jaw_depth,72,proposed,excludes hinge and thumb tab
+plate_thickness,10,proposed,each jaw
+closed_leaf_gap,0.8,proposed,set by four hard stops
+optical_aperture_diameter,10,proposed,
+optical_centre_y,-7,proposed,relative to jaw centre
+gasket_outer_diameter,22,proposed,
+gasket_inner_diameter,12,proposed,
+gasket_thickness,1.5,provisional,closed-cell silicone sponge; not yet sourced
+gasket_pocket_depth,1.1,proposed,0.4 protrusion per face
+diffuser_diameter,12.5,selected part,Edmund 63-224
+diffuser_thickness,1.6,selected part,Edmund 63-224
+hinge_axis_y,41,proposed,5 behind rear face
+hinge_axis_z,0.4,proposed,above lower leaf face
+hinge_pin_diameter,3,proposed,metal rod
+hinge_pin_length,58,proposed,
+hinge_press_bore,2.9,provisional,fit coupon
+hinge_free_bore,3.3,provisional,fit coupon
+insert_hole_diameter,4.0,provisional,insert OD tolerance unresolved
+magnet_diameter,6,provisional,four; pockets 6.2 x 3.2
+magnet_depth,3,provisional,
+lamp_diameter,25.4,provisional,MR8 envelope; cool fit only
+collimator_diameter,12.7,provisional,no selected part fits this yet
